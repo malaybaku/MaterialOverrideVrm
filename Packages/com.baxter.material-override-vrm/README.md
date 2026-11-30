@@ -30,7 +30,7 @@ UniVRMと本パッケージを導入します。
 ```json
 "com.vrmc.gltf": "https://github.com/vrm-c/UniVRM.git?path=/Packages/UniGLTF#v0.131.4",
 "com.vrmc.vrm": "https://github.com/vrm-c/UniVRM.git?path=/Packages/VRM10#v0.131.4",
-"xxx": "https://github.com/malaybaku/MaterialOverrideVrm.git?path=/Packages/com.baxter.material-override-vrm#v0.3.4",
+"com.baxter.material-override-vrm": "https://github.com/malaybaku/MaterialOverrideVrm.git?path=/Packages/com.baxter.material-override-vrm#v0.3.4",
 ```
 
 または、Package Managerの「+」→ **Add package from git URL...** で、以下の3つを追加します。
